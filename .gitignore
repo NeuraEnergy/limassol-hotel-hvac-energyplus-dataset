@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# EnergyPlus run artefacts
+*.err
+*.audit
+*.mtd
+*.eio
+*.rdd
+*.mdd
+*.shd
+*.bnd
+*.dbg
+*.edd
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp

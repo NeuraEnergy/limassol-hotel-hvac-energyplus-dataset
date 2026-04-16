@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Attribution not required (CC0). If you would like to cite this dataset, the following metadata is provided for convenience."
+title: "Limassol Hotel HVAC EnergyPlus Simulation Dataset"
+abstract: >
+  EnergyPlus simulation results for a large hotel under five fixed
+  chilled-water setpoints (12, 14, 16, 18, 20 C). Shared weather and
+  building model. Released under CC0 1.0 Universal to enable fair
+  benchmarking of HVAC control algorithms.
+type: dataset
+url: "https://github.com/NeuraEnergy/limassol-hotel-hvac-energyplus-dataset"
+license: CC0-1.0
+keywords:
+  - energyplus
+  - hvac
+  - cyprus
+  - limassol
+  - open-data
+  - building-energy
+  - reference-building
+  - doe-large-hotel
